@@ -11,3 +11,4 @@ The road has already been a long one with this project, but there is still much 
 * Finish message styles
 * Decide which icons should be included in the icon font to start and create said icons
 * Finish navbar styles
+* Finish loader styles
